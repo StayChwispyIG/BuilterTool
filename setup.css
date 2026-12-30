@@ -1,0 +1,12 @@
+.steps { display: grid; gap: 12px; }
+.panel { position: relative; border: 1px solid #d4d4d4; border-radius: 8px; background: #fff; }
+.panel .bar { display: flex; align-items: center; min-height: 48px; }
+.panel .body { padding: 0 16px 16px; }
+.grip { flex: none; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 8px; background: none; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.grip::before { content: ''; display: block; width: 12px; height: 20px; margin: auto; background: radial-gradient(circle, #303030 2px, transparent 2.2px) 0 0 / 7px 7px; }
+.grip:focus-visible { outline: 2px solid #005bd3; }
+.sorting { user-select: none; -webkit-user-select: none; }
+.sorting .panel { transition: transform 0.15s; }
+.sorting .body { display: none; }
+.sorting .lifted { z-index: 2; transition: none; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25); }
+@media (prefers-reduced-motion: reduce) { .sorting .panel { transition: none; } }
